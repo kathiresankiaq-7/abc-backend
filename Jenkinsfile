@@ -17,7 +17,7 @@ pipeline {
 
         stage('install & build') {
     steps {
-        sshagent(credentials: ['ec2_key']) {
+        sshagent(credentials: ['abc-backend']) {
 
             // Step 1: Copy cloned repo to EC2
             sh '''
