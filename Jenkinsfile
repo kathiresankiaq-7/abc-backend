@@ -10,7 +10,7 @@ pipeline {
         stage('clone backend repo') {
             steps {
                 git branch: 'main',
-                    credentialsId: 'github-credentials',
+                    credentialsId: 'git-cred',
                     url:'https://github.com/akshayshetty709/abc-backend.git'
             }
         }
