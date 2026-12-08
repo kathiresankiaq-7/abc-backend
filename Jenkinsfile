@@ -11,7 +11,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     credentialsId: 'git-cred',
-                    url:'https://github.com/akshayshetty709/abc-backend.git'
+                    url:'https://github.com/kathiresankiaq-7/abc-backend.git'
             }
         }
 
